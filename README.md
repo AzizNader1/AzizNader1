@@ -11,7 +11,7 @@
 
 ---
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=1B7896&center=true&vCenter=true&width=700&lines=ASP.NET+Core+%E2%80%A2+Clean+Architecture+%E2%80%A2+DDD;SQL+Server+%E2%80%A2+Secure+APIs+%E2%80%A2+Docker;EF+Core+%E2%80%A2+RBAC+%E2%80%A2+CQRS+%E2%80%A2+SOLID;Building+production-grade+.NET+systems+since+2022" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=1B7896&center=true&vCenter=true&width=700&lines=ASP.NET+Core+%E2%80%A2+Clean+Architecture+%E2%80%A2+DDD;SQL+Server+%E2%80%A2+Secure+APIs+%E2%80%A2+Docker;EF+Core+%E2%80%A2+RBAC+%E2%80%A2+CQRS+%E2%80%A2+SOLID;Building+production-grade+.NET+systems+since+2023" alt="Typing SVG" />
 
 </div>
 
