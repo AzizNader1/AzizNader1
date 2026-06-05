@@ -35,7 +35,7 @@ I'm a **.NET Backend Engineer** from Cairo, Egypt with a proven track record of 
 <table>
 <tr>
 <td width="25%" align="center">
-<img src="https://img.shields.io/badge/25%10-Faster_Data_Retrieval-1B7896?style=for-the-badge&labelColor=0F1B2D" /><br><br>
+<img src="https://img.shields.io/badge/25%25-Faster_Data_Retrieval-1B7896?style=for-the-badge&labelColor=0F1B2D" /><br><br>
 <sub><b>SQL Query Optimization</b></sub><br>
 <sub>Optimized LINQ + indexing across multiple projects</sub>
 </td>
